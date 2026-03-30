@@ -1,0 +1,6 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <item type="id" name="etName"/>
+    <item type="id" name="etAge"/>
+    <item type="id" name="btnAdd"/>
+</resources>
